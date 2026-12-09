@@ -7840,3 +7840,10 @@ $(document).on('knack-view-render.view_856', function (event, scene) {
 
 
 });
+// === TEST ONLY: GitHub version label (remove after the update test) ===
+window.GH_CODE_VERSION = 'v2';
+$(document).on('knack-scene-render.any', function () {
+    if (!document.getElementById('gh-version-label')) {
+        $('body').append('<div id="gh-version-label" style="position:fixed;bottom:8px;right:8px;z-index:9999;background:#0b5a47;color:#fff;font:12px sans-serif;padding:4px 8px;border-radius:4px;">Loaded from GitHub · v2</div>');
+    }
+});
